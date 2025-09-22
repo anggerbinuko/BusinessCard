@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">BusinessCard</string>
+    <string name="my_phone_number">+62123456789</string>
+    <string name="twitter_handle">\@anggerbinuko</string>
+    <string name="my_email">angger.binuko@gmail.com</string>
+    <string name="my_name">Angger Binuko</string>
+    <string name="my_title">Lecturer/Software Developer</string>
 </resources>
